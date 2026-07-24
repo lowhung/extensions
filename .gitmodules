@@ -838,6 +838,10 @@
 	path = extensions/comment-block-snippets
 	url = https://github.com/rami-shalhoub/comment-blocks-zed.git
 
+[submodule "extensions/compact"]
+	path = extensions/compact
+	url = https://github.com/lowhung/compact-zed.git
+
 [submodule "extensions/comphy-crisp-themes"]
 	path = extensions/comphy-crisp-themes
 	url = https://github.com/VatsalSy/comphy-zed-themes.git

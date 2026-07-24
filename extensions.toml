@@ -852,6 +852,10 @@ version = "0.6.6"
 submodule = "extensions/comment-block-snippets"
 version = "1.0.4"
 
+[compact]
+submodule = "extensions/compact"
+version = "1.2.0"
+
 [comphy-crisp-themes]
 submodule = "extensions/comphy-crisp-themes"
 version = "1.0.1"
